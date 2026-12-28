@@ -1197,6 +1197,17 @@ textarea:focus-visible {
     border-color: rgba(230, 92, 0, 0.25);
 }
 
+.phone-entry-repair {
+    flex-wrap: wrap;
+}
+
+.phone-badge-repair {
+    background: var(--teal-100);
+    color: var(--teal-700);
+    border-color: rgba(15, 118, 110, 0.25);
+    white-space: nowrap;
+}
+
 .contact-value {
     font-size: 17px;
     font-weight: 800;
