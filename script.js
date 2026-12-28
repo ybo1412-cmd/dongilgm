@@ -778,7 +778,7 @@
             nav_cta: '견적·설비 문의',
             hero_badge: '40년 축적된 기술력과 글로벌 파트너십',
             hero_title: '동일정공 × ENKONG<br>유리가공 자동화 설비의 세계적 기준',
-            hero_subtitle: '동일정공 자체 국산 생산 설비와 글로벌 합자·수입 라인업을 한눈에 비교하고 <br class="desktop-br">현장 조건에 최적화된 유리가공 솔루션을 제안합니다.',
+            hero_subtitle: '동일정공 자체 국산 생산 설비와 글로벌 수입기계 취급품목을 한눈에 비교하고 <br class="desktop-br">현장 조건에 최적화된 유리가공 솔루션을 제안합니다.',
             hero_btn_domestic: '동일정공 국산 기계',
             hero_btn_import: '수입기계 취급품목',
             hero_btn_repair: '중고기계수리사업부',
