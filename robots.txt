@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dongil-enkong.netlify.app/sitemap.xml
