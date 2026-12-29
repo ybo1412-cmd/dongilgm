@@ -854,10 +854,10 @@ textarea:focus-visible {
     background: var(--teal-700);
 }
 
-/* 중고기계수리사업부 사진 카드 */
+/* 중고기계수리사업부 사진 카드 (와이드 16:9 현장 사진) */
 .product-grid.repair-grid {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
 }
 
 .product-card.is-repair:hover {
@@ -871,13 +871,13 @@ textarea:focus-visible {
 .product-thumb.is-photo {
     padding: 0;
     height: auto;
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 16 / 9;
     background: #0f172a;
 }
 
 .product-thumb.is-photo img {
     object-fit: cover;
-    object-position: center 20%;
+    object-position: center;
 }
 
 .product-card.is-repair:hover .zoom-badge {

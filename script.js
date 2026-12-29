@@ -690,74 +690,91 @@
             keywords: 'han dong 한동 jcf2442 jcf2850 jcf3360 jcf3680 풀 강제 대류식 유리 강화 퍼니스 강화로 sgp pvb'
         },
 
-        // --- 중고기계수리사업부 (4개 항목) ---
+        // --- 중고기계수리사업부 (5개 항목) ---
         {
-            id: 'repair-drive-conveyor',
+            id: 'repair-universal-joint-shaft',
             category: 'repair',
             brand: 'REPAIR',
-            image: 'images/repair-drive-conveyor.webp',
-            tag: { ko: '중고기계수리 · 구동부', en: 'Used Repair · Drive & Track' },
-            title: { ko: '구동부·컨베이어 트랙 오버홀', en: 'Drive Unit & Conveyor Track Overhaul' },
+            image: 'images/repair-universal-joint-shaft.webp',
+            tag: { ko: '중고기계수리 · 동력전달부', en: 'Used Repair · Powertrain' },
+            title: { ko: '유니버설 조인트 · 구동축 분해 정비', en: 'Universal Joint & Drive Shaft Overhaul' },
             desc: {
-                ko: '스핀들 모터·감속기·구동축 분해 정비 및 컨베이어 체인·패드 정밀 점검과 마모 부품 복원',
-                en: 'Disassembly and servicing of spindle motors, gear reducers, drive shafts, and conveyor pads'
+                ko: '유니버설 조인트·수직 구동축·기어박스 분해 점검, 유격 보정 및 공압 레귤레이터 라인 정밀 정비',
+                en: 'Disassembly and servicing of universal joints, vertical drive shafts, gearboxes, and pneumatic lines'
             },
             specs: {
-                ko: '모터·감속기 정비 · 트랙 장력·마모 복원',
-                en: 'Motor & reducer service · Track tension & wear restoration'
+                ko: '동력전달축 유격 보정 · 베어링·씰 복원',
+                en: 'Shaft backlash calibration · Bearing & seal rebuild'
             },
-            keywords: '중고기계수리사업부 중고 기계 수리 오버홀 구동부 컨베이어 트랙 체인 패드 모터 감속기'
+            keywords: '중고기계수리사업부 중고 기계 수리 오버홀 유니버설 조인트 구동축 동력전달 기어박스 공압 베어링'
         },
         {
-            id: 'repair-control-panel',
+            id: 'repair-double-edger-conveyor',
             category: 'repair',
             brand: 'REPAIR',
-            image: 'images/repair-control-panel.webp',
-            tag: { ko: '중고기계수리 · 전장', en: 'Used Repair · Electrical' },
-            title: { ko: '전기·제어반 정밀 점검 및 수리', en: 'Electrical & Control Panel Overhaul' },
+            image: 'images/repair-double-edger-conveyor.webp',
+            tag: { ko: '중고기계수리 · 양각면기', en: 'Used Repair · Double Edger' },
+            title: { ko: '양각면기 이송부 · 터치 제어반 정밀 정비', en: 'Double Edger Conveyor & HMI Control Servicing' },
             desc: {
-                ko: '제어반 배선·차단기·인버터 회로 진단, 전기 도면 대조 점검 및 냉각 배관·모터부 동시 정비',
-                en: 'Wiring, breaker & circuit diagnostics, schematic verification, plus cooling piping & motor servicing'
+                ko: '양각면기 이송 벨트·가이드 롤러 평행도 정렬, 연마 헤드부 점검 및 터치 제어 시스템 정밀 세팅',
+                en: 'Parallel alignment of double-edger transport belts & guide rollers with spindle head and HMI tuning'
             },
             specs: {
-                ko: '테스터기 정밀 진단 · 배선 교체 · 제어반 복원',
-                en: 'Multimeter diagnostics · Rewiring · Panel restoration'
+                ko: '이송 라인 평행 정렬 · 제어 파라미터 최적화',
+                en: 'Transport parallelism alignment · HMI parameter tuning'
             },
-            keywords: '중고기계수리사업부 중고 기계 수리 오버홀 전기 제어반 배선 회로 인버터 도면 진단 정비'
+            keywords: '중고기계수리사업부 중고 기계 수리 오버홀 양각면기 이송 벨트 컨베이어 터치 제어반 평행 정렬'
         },
         {
-            id: 'repair-commissioning-test',
+            id: 'repair-spindle-head-motor',
             category: 'repair',
             brand: 'REPAIR',
-            image: 'images/repair-commissioning-test.webp',
-            tag: { ko: '중고기계수리 · 시운전', en: 'Used Repair · Commissioning' },
-            title: { ko: '종합 시운전 및 품질 검증', en: 'Final Commissioning & Quality Verification' },
+            image: 'images/repair-spindle-head-motor.webp',
+            tag: { ko: '중고기계수리 · 스핀들 헤드', en: 'Used Repair · Spindle & Motor' },
+            title: { ko: '다축 스핀들 모터 · 연마 헤드 오버홀', en: 'Multi-Spindle Motor & Grinding Head Overhaul' },
             desc: {
-                ko: '조작반 스위치·비상정지·전장 최종 테스트 및 다이얼 게이지 기반 가공부 정밀도 출고 검증',
-                en: 'Final console, E-stop & electrical tests with dial-indicator precision check before delivery'
+                ko: '다축 연마 모터·각도 조절 슬라이드·감속기 분해 수리 및 캐터필러 트랙 하부 구동계 정밀 복원',
+                en: 'Complete overhaul of multi-spindle grinding motors, tilt slides, gear reducers, and lower track drive'
             },
             specs: {
-                ko: '전장 안전 검증 · 가공부 정밀도 최종 조정',
-                en: 'Safety interlock check · Final precision calibration'
+                ko: '스핀들 베어링 교체 · 경사 이송부 정밀 복원',
+                en: 'Spindle bearing replacement · Tilt slide restoration'
             },
-            keywords: '중고기계수리사업부 중고 기계 수리 오버홀 시운전 품질 검증 테스트 조작반 출고 점검'
+            keywords: '중고기계수리사업부 중고 기계 수리 오버홀 스핀들 모터 연마 헤드 감속기 캐터필러 트랙'
         },
         {
-            id: 'repair-mechanical-alignment',
+            id: 'repair-multihead-cooling-console',
             category: 'repair',
             brand: 'REPAIR',
-            image: 'images/repair-mechanical-alignment.webp',
-            tag: { ko: '중고기계수리 · 정밀 정렬', en: 'Used Repair · Alignment' },
-            title: { ko: '동력전달부 복원 및 정밀 정렬', en: 'Powertrain Restoration & Precision Alignment' },
+            image: 'images/repair-multihead-cooling-console.webp',
+            tag: { ko: '중고기계수리 · 연마부·배관', en: 'Used Repair · Heads & Piping' },
+            title: { ko: '연마 헤드 라인 · 냉각수 배관 및 전장 복원', en: 'Grinding Head Line, Cooling Manifold & Console Repair' },
             desc: {
-                ko: '유니버설 조인트·구동축·스핀들 헤드 정비, 공압 레귤레이터 점검 및 다이얼 게이지 정밀 정렬',
-                en: 'Universal joint, shaft & spindle head servicing, pneumatic check, and dial gauge alignment'
+                ko: '연속 다축 스핀들 하우징·구동 모터 정비, 냉각수 매니폴드 배관 보수 및 상부 전류계·조작반 점검',
+                en: 'Servicing of inline spindle housings, drive motor, coolant manifold piping, and upper meter console'
             },
             specs: {
-                ko: '동력축 정밀 정렬 · 베어링·공압부 교체',
-                en: 'Drive shaft alignment · Bearing & pneumatic replacement'
+                ko: '다축 헤드 동기 점검 · 냉각·급수 라인 정비',
+                en: 'Multi-head sync check · Coolant line refurbishment'
             },
-            keywords: '중고기계수리사업부 중고 기계 수리 오버홀 유니버설 조인트 동력축 정렬 다이얼 게이지 베어링 공압 스핀들'
+            keywords: '중고기계수리사업부 중고 기계 수리 오버홀 연마 헤드 냉각수 배관 전장 전류계 조작반 모터'
+        },
+        {
+            id: 'repair-bevel-carriage-calibration',
+            category: 'repair',
+            brand: 'REPAIR',
+            image: 'images/repair-bevel-carriage-calibration.webp',
+            tag: { ko: '중고기계수리 · 베벨 정밀조정', en: 'Used Repair · Bevel Calibration' },
+            title: { ko: '베벨 면취기 경사 연마부 · 승강축 정밀 교정', en: 'Bevelling Machine Angle Carriage & Lift Calibration' },
+            desc: {
+                ko: '베벨 경사 모터 캐리지·스크류 승강축 정밀 세팅, 공압·윤활 계통 점검 및 출고 전 부하 시운전',
+                en: 'Precision calibration of bevel motor carriages and screw jacks with pneumatic/lubrication & load testing'
+            },
+            specs: {
+                ko: '베벨 각도·승강 정밀 교정 · 출고 전 시운전',
+                en: 'Bevel angle & lift calibration · Pre-delivery test'
+            },
+            keywords: '중고기계수리사업부 중고 기계 수리 오버홀 베벨 면취기 경사 연마 승강축 교정 시운전'
         }
     ];
 
@@ -812,10 +829,10 @@
             products_eyebrow: 'EQUIPMENT LINEUP',
             products_title: '주요 설비 라인업',
             products_desc: '동일정공 국산 생산 기계와 수입 기계를 구분해 구성했습니다. 카드를 클릭하면 전체 사양표 팝업과 견적 바로가기를 이용할 수 있습니다.',
-            filter_all: '전체 보기 (43)',
+            filter_all: '전체 보기 (44)',
             filter_domestic: '동일정공 국산 (4)',
             filter_import: '수입 전체 (35)',
-            filter_repair: '중고기계수리사업부 (4)',
+            filter_repair: '중고기계수리사업부 (5)',
             search_placeholder: '모델명·키워드 검색 (예: MDE, SM24, 절단기, 강화로, 복층유리, 로봇암)',
             cat_domestic_title: '동일정공 국산 기계',
             cat_domestic_desc: '대한민국 자체 설계·생산 직선 면취·베벨·코팅 라인',
@@ -934,10 +951,10 @@
             products_eyebrow: 'EQUIPMENT LINEUP',
             products_title: 'Equipment Lineup',
             products_desc: 'Domestic and imported machines are clearly separated. Click any card to view its full spec sheet and request a quote.',
-            filter_all: 'All (43)',
+            filter_all: 'All (44)',
             filter_domestic: 'Korea Made (4)',
             filter_import: 'Imported (35)',
-            filter_repair: 'Used Repair (4)',
+            filter_repair: 'Used Repair (5)',
             search_placeholder: 'Search model (e.g., MDE, SM24, Cutting, Furnace, IG Line)',
             cat_domestic_title: 'DONGIL Korea-Made Machinery',
             cat_domestic_desc: 'In-house designed straight-line edging, bevelling & mirror coating lines',
